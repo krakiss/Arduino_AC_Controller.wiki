@@ -10,5 +10,3 @@ The code reflect this continuous change and the unpanned expansion of the code. 
 For the hardware, the full installation require a ESP8266,a resistor, one IR module and a sensor (I have used first one AM2320 and after a HTU21D as in Singapore the first one saturate on humidity after a short while. both anyway are using I2C).
  
 The bare minimum installation,anyway, required only D1mini and a IR module.
-
-The code 
