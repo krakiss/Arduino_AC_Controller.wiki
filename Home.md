@@ -14,4 +14,4 @@ For the hardware, the full installation require a ESP8266,a resistor, one IR mod
  
 The bare minimum installation,anyway, required only D1mini and a IR module.
 
-If you are interested in helping the project or.. just in using it, let me know.
+If you are interested in helping the project or.. just in using it, let me know: the code need to be probably rewrite to be more readable and the wiki expanded.
